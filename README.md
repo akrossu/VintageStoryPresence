@@ -4,6 +4,8 @@ An extensible Vintage Story client-side mod to show your in-game activity as you
 
 The intent with this mod was to simplify both the user experience and developer experience. When loading in, config values are already set and look great, but if you'd like to make it your own, there are a lot of options :D
 
+Available on the [Vintage Story ModDB](https://mods.vintagestory.at/vintagestorypresence)
+
 ##
 
 <div>
@@ -29,9 +31,14 @@ The intent with this mod was to simplify both the user experience and developer 
 </div>
 
 ### Requirements
-- **Discord stable 543408+**
-- **Vintage Story 1.22.2+**
-- (optional) **[ConfigLib](https://mods.vintagestory.at/configlib) 1.12.0+**
+- **Discord stable 698224+**
+- **Vintage Story 1.22.0-pre.1+**
+- (optional) **[ConfigLib](https://mods.vintagestory.at/configlib) 1.13.2**
 
 > This mod uses the [DiscordRPC-NativeAOT](https://www.nuget.org/packages/DiscordRPC-NativeAOT) NuGet package, which performs all crossplatform compatability layering. If there are any platform compatability problems, please create an issue [here](https://github.com/samse1337/DiscordRPC-NativeAOT/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20).
 
+### Customization
+
+Whether you want simple customization or more complex, head over to the [Wiki Homepage](https://github.com/akrossu/VintageStoryPresence/wiki) to see how it works!
+
+If you are a modpack creator, server owner, or a fellow developer that wants to customize and tailor your experience, refer to the [VintageStoryPresence Wiki Page](https://github.com/akrossu/VintageStoryPresence/wiki/For-Modpack-Creators) for your use case. If there are any improvements or you want to contribute, feel free to always open an [issue](https://github.com/akrossu/VintageStoryPresence/issues?q=sort%3Aupdated-desc+is%3Aissue+state%3Aopen+) on the GitHub page or even open a pr!
