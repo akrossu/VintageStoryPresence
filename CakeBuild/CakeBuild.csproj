@@ -7,9 +7,9 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Newtonsoft.Json" Version="13.0.4"/>
         <PackageReference Include="Cake.Frosting" Version="7.1.0" />
         <PackageReference Include="Cake.Json" Version="11.0.0" />
+        <PackageReference Include="Newtonsoft.Json" Version="14.0.1-beta2" />
     </ItemGroup>
 
     <ItemGroup>
