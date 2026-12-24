@@ -1,4 +1,6 @@
-﻿using System.Text.RegularExpressions;
+﻿using System.Collections.Generic;
+using System.Linq;
+using System.Text.RegularExpressions;
 using VintageStoryPresence.Common.Presence.Context;
 
 namespace VintageStoryPresence.Common.Presence;
@@ -30,6 +32,17 @@ public static partial class PresenceResolver
              */
             return "{{" + key + "}}";
         });
+    }
+    
+    public static IEnumerable<string> GetCommands(string command)
+    {
+        if (string.IsNullOrWhiteSpace(command)) return Enumerable.Empty<string>();
+
+        command = command
+            .Replace("{{", "{")
+            .Replace("}}", "}");
+
+        return PlaceholderRegex.Matches(command).Select(match => match.Groups[1].Value);
     }
 
     [GeneratedRegex(@"(?<!\{)\{(.*?)}(?!})", RegexOptions.Compiled)]

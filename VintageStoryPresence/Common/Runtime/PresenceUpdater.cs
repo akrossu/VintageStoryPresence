@@ -21,6 +21,8 @@ public static class PresenceUpdater
     {
         try
         {
+            PresenceFunctionRegistry.RefreshActiveCommands();
+            
             PresenceContext context = PresenceContextBuilder.BuildContext();
 
             RichPresence presence = PresenceBuilder.Build(context);

@@ -1,4 +1,5 @@
-﻿using Vintagestory.API.Client;
+﻿using System.Linq;
+using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using VintageStoryPresence.Common;
 using VintageStoryPresence.Common.Config;
@@ -25,6 +26,9 @@ public class VintageStoryPresenceModSystem : ModSystem
 
         PresenceCore.InitializeClient(capi);
         PresenceCommands.RegisterDefaults();
+
+        // caches currently used commands
+        PresenceFunctionRegistry.RefreshActiveCommands();
 
         // Checks when ConfigLib has enabled the AppIdToggle
         DiscordRpcService.InitializeDiscordRpc(ConfigManager.Config.AppIdToggle
